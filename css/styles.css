@@ -929,7 +929,10 @@ body {
 }
 
 .dark-mode .resources__title,
-.dark-mode .resources__intro,
+.dark-mode .resources__intro {
+  color: var(--dm-text);
+}
+
 .dark-mode .resources__link {
   border-color: var(--dm-border);
   background-color: var(--dm-bg);

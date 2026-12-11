@@ -53,6 +53,11 @@ const resources = [
         note: 'Guías de Google sobre performance, accesibilidad y PWAs',
       },
       {
+        title: 'Frontend Masters',
+        url: 'https://frontendmasters.com/',
+        note: 'Cursos avanzados de desarrollo frontend',
+      },
+      {
         title: 'CSS Flexbox Generator',
         url: 'https://www.cssportal.com/css-flexbox-generator/',
         note: 'Generador interactivo de Flexbox con vista previa en vivo',
