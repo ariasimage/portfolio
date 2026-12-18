@@ -1,4 +1,4 @@
-// Si un proyecto no tiene demo, se deja demo: '' y el botón no se pinta.
+// Si un proyecto no tiene demo, se deja demo vacía (demo: '',) y el botón no se pinta.
 const projects = [
   {
     title: 'Portfolio personal',
