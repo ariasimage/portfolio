@@ -13,8 +13,8 @@ const projects = [
     description:
       'Dashboard personal con reloj en tiempo real, previsión del tiempo, generador de contraseñas, gestor de enlaces y fondos aleatorios.',
     tags: ['HTML5', 'CSS3', 'JavaScript', 'WeatherAPI', 'localStorage'],
-    github: 'https://github.com/ariasimage/project-break-I',
-    demo: 'https://ariasimage.github.io/project-break-I/',
+    github: 'https://github.com/ariasimage/project-break-dashboard',
+    demo: 'https://ariasimage.github.io/project-break-dashboard/',
   },
 ];
 
