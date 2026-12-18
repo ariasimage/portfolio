@@ -4,6 +4,7 @@ import menu from './utils/menu.js';
 import skillsList from './utils/skillsList.js';
 import cheatsheetsList from './utils/cheatsheetsList.js';
 import resourcesGenerator from './utils/resourcesGenerator.js';
+import projectsList from './utils/projectsList.js';
 
 // Cargar templates de header y footer
 const siteHeader = document.querySelector('header');
@@ -23,3 +24,4 @@ menu();
 skillsList();
 cheatsheetsList();
 resourcesGenerator();
+projectsList();
