@@ -13,6 +13,8 @@ export const header = `
   </nav>
 
   <div class="header__actions">
+    <div class="weather"></div>
+
     <button
       class="theme__toggle"
       type="button"

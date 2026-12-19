@@ -1252,6 +1252,37 @@ body {
   gap: var(--space-lg);
 }
 
+/* Widget del tiempo */
+.weather {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--color-white);
+}
+
+.weather__top {
+  display: flex;
+  align-items: center;
+}
+
+.weather__icon {
+  width: 28px;
+  height: 28px;
+}
+
+.weather__temp {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
+}
+
+.weather__city {
+  font-size: var(--font-size-2xs);
+  line-height: 1;
+  letter-spacing: 1px;
+  color: var(--color-grey);
+}
+
 .theme__toggle {
   display: flex;
   align-items: center;
@@ -1510,36 +1541,6 @@ body {
 }
 
 @media (min-width: 768px) {
-  .nav__hamburguer {
-    display: none;
-  }
-
-  .nav__main {
-    flex-direction: row;
-    position: static;
-    width: auto;
-    height: auto;
-    padding: 0;
-    background-color: transparent;
-    border-left: 0;
-    overflow: visible;
-    transform: none;
-    visibility: visible;
-  }
-
-  .nav__links {
-    flex-direction: row;
-    gap: var(--space-lg);
-  }
-
-  .nav__links--li a {
-    padding: 0;
-  }
-
-  .nav__main.active .nav__links--li {
-    border-bottom: 0;
-  }
-
   .section {
     padding: var(--space-4xl) var(--space-3xl);
   }
@@ -1619,6 +1620,38 @@ body {
 
   .cheatsheet__section {
     padding: var(--space-xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  .nav__hamburguer {
+    display: none;
+  }
+
+  .nav__main {
+    flex-direction: row;
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 0;
+    background-color: transparent;
+    border-left: 0;
+    overflow: visible;
+    transform: none;
+    visibility: visible;
+  }
+
+  .nav__links {
+    flex-direction: row;
+    gap: var(--space-lg);
+  }
+
+  .nav__links--li a {
+    padding: 0;
+  }
+
+  .nav__main.active .nav__links--li {
+    border-bottom: 0;
   }
 }
 

@@ -6,6 +6,7 @@ import cheatsheetsList from './utils/cheatsheetsList.js';
 import resourcesGenerator from './utils/resourcesGenerator.js';
 import projectsList from './utils/projectsList.js';
 import formMessage from './utils/formMessage.js';
+import getWeather from './utils/weather.js';
 
 // Cargar templates de header y footer
 const siteHeader = document.querySelector('header');
@@ -27,3 +28,4 @@ cheatsheetsList();
 resourcesGenerator();
 projectsList();
 formMessage();
+getWeather();
