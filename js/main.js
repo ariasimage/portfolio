@@ -5,6 +5,7 @@ import skillsList from './utils/skillsList.js';
 import cheatsheetsList from './utils/cheatsheetsList.js';
 import resourcesGenerator from './utils/resourcesGenerator.js';
 import projectsList from './utils/projectsList.js';
+import formMessage from './utils/formMessage.js';
 
 // Cargar templates de header y footer
 const siteHeader = document.querySelector('header');
@@ -25,3 +26,4 @@ skillsList();
 cheatsheetsList();
 resourcesGenerator();
 projectsList();
+formMessage();
