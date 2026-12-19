@@ -1,6 +1,3 @@
-// Plantillas reutilizables: el HTML del header y del footer vive aquí,
-// una sola vez, y main.js lo inyecta en cada página.
-
 export const header = `
   <a href="index.html" class="logo">JA</a>
 

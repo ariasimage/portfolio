@@ -21,7 +21,7 @@ const skills = [
     name: 'JavaScript',
     icon: './assets/img/javascript.svg',
     state: 'dominada',
-    level: 'básico',
+    level: 'básico-intermedio',
     description:
       'Sintaxis ES6+, manipulación del DOM, consumo de APIs con fetch, async/await y módulos.',
     tags: ['ES6+', 'DOM', 'Fetch API', 'Async/Await'],

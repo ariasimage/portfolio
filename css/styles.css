@@ -711,7 +711,7 @@ body {
 
 .skill__level {
   font-size: var(--font-size-2xs);
-  letter-spacing: 3px;
+  letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--color-secondary);
 }
@@ -789,7 +789,6 @@ body {
   gap: var(--space-xl);
 }
 
-/* Card con borde negro y sombra sólida desplazada */
 .project-card {
   display: flex;
   flex-direction: column;
@@ -1083,20 +1082,6 @@ body {
   display: none;
 }
 
-@media (min-width: 768px) {
-  .cheatsheet__nav {
-    display: flex;
-    justify-content: center;
-    position: sticky;
-    top: 70px;
-    z-index: 900;
-    padding: 0 var(--space-xl);
-    border-bottom: 1px solid var(--color-dark);
-    background-color: var(--color-white);
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
-  }
-}
-
 .cheatsheet__nav-list {
   display: flex;
   justify-content: space-between;
@@ -1208,12 +1193,6 @@ body {
   padding: 0 var(--space-2xs);
   background-color: var(--color-light);
   font-family: 'Courier New', Courier, monospace;
-}
-
-@media (min-width: 768px) {
-  .cheatsheet__section {
-    padding: var(--space-xl);
-  }
 }
 
 /* MODO OSCURO */
@@ -1360,8 +1339,6 @@ body {
   color: var(--dm-text);
 }
 
-/* Tarjetas de proyectos */
-/* En oscuro la sombra negra no se vería: pasa a blanca, con borde gris */
 .dark-mode .project-card {
   border-color: var(--dm-border);
   background-color: var(--dm-bg);
@@ -1565,6 +1542,22 @@ body {
 
   .about__card {
     flex: 1 1 50%;
+  }
+
+  .cheatsheet__nav {
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 70px;
+    z-index: 900;
+    padding: 0 var(--space-xl);
+    border-bottom: 1px solid var(--color-dark);
+    background-color: var(--color-white);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  }
+
+  .cheatsheet__section {
+    padding: var(--space-xl);
   }
 }
 

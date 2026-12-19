@@ -3,7 +3,7 @@ const projects = [
   {
     title: 'Portfolio personal',
     description:
-      'Mi portfolio, desarrollado durante el bootcamp de The Bridge: modo oscuro persistente, widget del tiempo, cheatsheets, página de recursos y formulario de contacto.',
+      'Portfolio personal con integración de APIs, dark mode y diseño responsive. Proyecto desarrollado con HTML5, CSS3 y JavaScript vanilla usando arquitectura modular.',
     tags: ['HTML5', 'CSS3', 'JavaScript', 'WeatherAPI'],
     github: 'https://github.com/ariasimage/portfolio',
     demo: '',
