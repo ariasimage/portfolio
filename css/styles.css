@@ -499,13 +499,46 @@ body {
 
 /* Aviso de mensaje enviado (se muestra con ?enviado=true en la URL) */
 .contact__success {
-  padding: var(--space-md) var(--space-lg);
-  border-left: 4px solid var(--color-dark);
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  border: 2px solid var(--color-dark);
   background-color: var(--color-white);
+  box-shadow: 6px 6px 0 var(--color-dark);
   font-size: var(--font-size-sm);
   line-height: 1.7;
   letter-spacing: 1px;
   color: var(--color-dark);
+}
+
+/* El display va aquí para no anular el atributo hidden */
+.contact__success:not([hidden]) {
+  display: flex;
+}
+
+.contact__success-icon {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-dark);
+  font-size: var(--font-size-sm);
+  color: var(--color-white);
+}
+
+.contact__success-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.contact__success-title {
+  font-size: var(--font-size-2xs);
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
 
 .about__intro {
@@ -1321,9 +1354,15 @@ body {
 }
 
 .dark-mode .contact__success {
-  border-left-color: var(--color-white);
+  border-color: var(--dm-border);
   background-color: var(--dm-bg);
+  box-shadow: 6px 6px 0 var(--color-white);
   color: var(--dm-text);
+}
+
+.dark-mode .contact__success-icon {
+  background-color: var(--color-white);
+  color: var(--color-dark);
 }
 
 .dark-mode .footer {
