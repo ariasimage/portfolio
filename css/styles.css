@@ -461,7 +461,7 @@ body {
 }
 
 .contact__textarea {
-  resize: vertical;
+  resize: none;
   min-height: 160px;
 }
 
