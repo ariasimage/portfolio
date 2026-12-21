@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
 
 :root {
-  --color-primary: #2c3e50;
   --color-secondary: #555;
   --color-text: #333333;
   --color-white: #fff;
@@ -26,7 +25,6 @@
   --font-size-2xl: 2rem; /* 32px */
   --font-size-3xl: 2.5rem; /* 40px */
   --font-size-4xl: 3rem; /* 48px */
-  --font-size-5xl: 3.5rem; /* 56px */
   --font-size-6xl: 4.5rem; /* 72px */
 
   --space-3xs: 0.125rem; /* 2px */
@@ -75,7 +73,6 @@ body {
   position: sticky;
   top: 0;
   background-color: var(--color-dark);
-  box-shadow: var(--shadow-md);
   z-index: 1000;
   padding: var(--space-md) var(--space-xl);
   border-bottom: 1px solid var(--color-light);
@@ -292,6 +289,10 @@ body {
   opacity: 0.6;
 }
 
+.section--light .section__label {
+  color: var(--color-secondary);
+}
+
 .section__container {
   max-width: 1200px;
   margin: 0 auto;
@@ -400,7 +401,7 @@ body {
 }
 
 .contact__title {
-  font-size: var(--font-size-4xl);
+  font-size: var(--font-size-3xl);
   font-weight: var(--font-weight-extraBold);
   line-height: 1;
   color: var(--color-dark);
@@ -511,7 +512,6 @@ body {
   color: var(--color-dark);
 }
 
-/* El display va aquí para no anular el atributo hidden */
 .contact__success:not([hidden]) {
   display: flex;
 }
@@ -1061,7 +1061,6 @@ body {
   color: var(--color-secondary);
 }
 
-/* Recursos y tabs */
 .dark-mode .resources {
   background-color: var(--dm-surface);
   color: var(--dm-text);
@@ -1126,7 +1125,6 @@ body {
   padding: var(--space-3xl) var(--space-xl);
 }
 
-/* Navegación sticky arriba, bajo el header: oculta en móvil */
 .cheatsheet__nav {
   display: none;
 }
@@ -1252,7 +1250,6 @@ body {
   gap: var(--space-lg);
 }
 
-/* Widget del tiempo */
 .weather {
   display: flex;
   flex-direction: column;
@@ -1346,6 +1343,7 @@ body {
   color: var(--dm-text);
 }
 
+.dark-mode .section--light .section__label,
 .dark-mode .section--light .about__date,
 .dark-mode .about__card-num,
 .dark-mode .contact__tag,
@@ -1411,7 +1409,6 @@ body {
   color: var(--color-white);
 }
 
-/* Tarjetas de skills */
 .dark-mode .skill__card {
   border-color: var(--dm-border);
   background-color: var(--dm-surface);
@@ -1486,7 +1483,6 @@ body {
   color: var(--dm-text);
 }
 
-/* Cheatsheets (páginas) */
 .dark-mode .cheatsheet__page {
   background-color: var(--dm-surface);
   color: var(--dm-text);
@@ -1603,7 +1599,7 @@ body {
   }
 
   .about__card {
-    flex: 1 1 50%;
+    flex: 1 1 calc(50% - var(--space-lg));
   }
 
   .cheatsheet__nav {

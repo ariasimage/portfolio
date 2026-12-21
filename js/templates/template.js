@@ -8,7 +8,7 @@ export const header = `
       <li class="nav__links--li"><a href="index.html#projects">Projects</a></li>
       <li class="nav__links--li"><a href="index.html#cheatsheets">Cheatsheets</a></li>
       <li class="nav__links--li"><a href="recursos.html">Recursos</a></li>
-      <li class="nav__links--li"><a href="contacto.html">Contact</a></li>
+      <li class="nav__links--li"><a href="contacto.html">Contacto</a></li>
     </ul>
   </nav>
 

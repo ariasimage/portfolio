@@ -29,6 +29,14 @@ const menu = () => {
         closeMenu();
       }
     });
+
+    // Cerrar el menú con la tecla Esc y devolver el foco al botón
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+        closeMenu();
+        hamburger.focus();
+      }
+    });
   }
 };
 
