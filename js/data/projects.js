@@ -16,6 +16,14 @@ const projects = [
     github: 'https://github.com/ariasimage/project-break-dashboard',
     demo: 'https://ariasimage.github.io/project-break-dashboard/',
   },
+  {
+    title: 'Work Archive · Maquetación',
+    description:
+      'Archivo de trabajos de maquetación HTML y CSS para hola.com (landings, microsites, formularios y un flujo de registro y login) y una web freelance, con capturas en escritorio y móvil.',
+    tags: ['HTML5', 'CSS3', 'Responsive'],
+    github: 'https://github.com/ariasimage/work-archive',
+    demo: 'https://ariasimage.github.io/work-archive/',
+  },
 ];
 
 export default projects;
