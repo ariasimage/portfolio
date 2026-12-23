@@ -18,6 +18,15 @@ const skills = [
     tags: ['Flexbox', 'Grid', 'Responsive'],
   },
   {
+    name: 'SASS/SCSS',
+    icon: './assets/img/sass.svg',
+    state: 'dominada',
+    level: 'intermedio',
+    description:
+      'Preprocesador CSS para organizar estilos mediante variables, mixins, partials y anidación.',
+    tags: ['Preprocesador', 'Mixins', 'Variables'],
+  },
+  {
     name: 'JavaScript',
     icon: './assets/img/javascript.svg',
     state: 'dominada',
@@ -160,15 +169,6 @@ const skills = [
     description:
       'Empaquetador y servidor de desarrollo rápido para aplicaciones frontend modernas.',
     tags: ['Build', 'Dev Server', 'Bundler'],
-  },
-  {
-    name: 'SASS/SCSS',
-    icon: './assets/img/sass.svg',
-    state: 'dominada',
-    level: 'intermedio',
-    description:
-      'Preprocesador CSS para organizar estilos mediante variables, mixins, partials y anidación.',
-    tags: ['Preprocesador', 'Mixins', 'Variables'],
   },
   {
     name: 'Bootstrap',
